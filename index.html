@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <title>업무 개선 요청</title>
+</head>
+<body>
+  <h2>오늘 업무 중 불편했던 점을 적어주세요</h2>
+
+  <textarea id="issue" rows="6" cols="50"
+    placeholder="예: 폐기물 처리 동선이 너무 복잡합니다"></textarea>
+  <br><br>
+  <button onclick="submitIssue()">AI에게 정리 요청</button>
+
+  <h3>AI 정리 결과</h3>
+  <pre id="result"></pre>
+
+  <script>
+    function submitIssue() {
+      const text = document.getElementById("issue").value;
+      document.getElementById("result").innerText =
+        "👉 이 내용이 AI로 전달됩니다:\n\n" + text;
+    }
+  </script>
+</body>
+</html>
